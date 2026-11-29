@@ -23,7 +23,7 @@ export class HomePage {
     {
       type: 'signal',
       title: 'Signal',
-      contact: 'StellarSecurity.20',
+      contact: 'stellarsecurity.30',
       description: 'Contact us on Signal or Molly and get help.',
     },
     {
